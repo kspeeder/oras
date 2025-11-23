@@ -88,5 +88,5 @@ go run ./cmd/fileUploader \
 - `store.go`: File store initialization.
 - `config.go`: Build and push manifest config blob.
 - `chunk.go`: File chunking, annotations, and adding blobs to the store (streaming reads, no temp files).
-- `uploader.go`: Orchestrates packing manifest, pushing to GHCR, and progress callbacks.
+- `uploader.go`: Orchestrates packing manifest, pushing to GHCR, and progress callbacks; supports `-plain-http` for non-TLS registries.
 - `logging.go`: Push/log hooks for copy progress.

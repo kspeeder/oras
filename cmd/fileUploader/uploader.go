@@ -27,6 +27,7 @@ func upload(ctx context.Context, opts uploaderOptions) error {
 		return fmt.Errorf("create repository: %w", err)
 	}
 	repo.Client = authClient(opts.Username, opts.Password)
+	repo.PlainHTTP = opts.PlainHTTP
 
 	store, err := newFileStore()
 	if err != nil {

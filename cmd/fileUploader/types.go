@@ -42,4 +42,5 @@ type uploaderOptions struct {
 	Password  string
 	ChunkSize int64
 	Files     []string
+	PlainHTTP bool
 }
